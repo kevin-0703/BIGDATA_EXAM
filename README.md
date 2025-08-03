@@ -1,0 +1,1 @@
+here is a link to final course capstone project for bigdata analysis. inside the project you shall find a power BI file, cleaned dataset obtained from jupyter notebook and a power point presentation giving a short preview of the project:https://drive.google.com/drive/folders/1ZjJoHoPp7ZPpZeEqChh_k4tCOdMUt7LK?usp=sharing
